@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+  --font-accent: var(--font-cormorant), ui-serif, Georgia, serif;
+
+  --color-espresso-950: #1b100a;
+  --color-espresso-900: #291910;
+  --color-espresso-800: #392418;
+  --color-espresso-700: #4c3121;
+  --color-oat-50: #fcf9f5;
+  --color-oat-100: #f6efe6;
+  --color-oat-200: #ece0d1;
+  --color-oat-300: #deccb7;
+  --color-caramel-500: #a86434;
+  --color-caramel-600: #8f5026;
+  --color-cocoa-600: #6d5748;
+  --color-cocoa-700: #523e31;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f6efe6;
+  color: #291910;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Halus untuk scrollbar & selection */
+::selection {
+  background-color: #a86434;
+  color: #fcf9f5;
+}
