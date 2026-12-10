@@ -32,3 +32,5 @@ Aplikasi web katalog produk UMKM **"Here Come The Bun"** dibangun menggunakan **
 1. Push repositori ini ke GitHub (`.env*` sudah masuk di `.gitignore`).
 2. Import repositori di **Vercel**, lalu hubungkan database **Neon Postgres** melalui **Vercel Marketplace** sehingga `DATABASE_URL` / `POSTGRES_URL` terisi otomatis.
 3. Deploy — tabel `products` dan menu awal akan terbuat otomatis saat halaman pertama kali dibuka.
+
+Catatan: Uji coba branch preview/update-deskripsi untuk deployment preview Vercel.
